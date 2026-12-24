@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Katalog Mobil — Prima Motor Bandung</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="katalog">
+<div id="site-header"></div>
+
+<section class="page-hero">
+  <div class="container">
+    <nav class="crumbs">
+      <a href="index.html">Beranda</a><span>/</span><strong>Katalog</strong>
+    </nav>
+    <h1>Katalog Mobil</h1>
+    <p>Pilih mobil sesuai kebutuhan Anda. Klik kartu untuk melihat spesifikasi lengkap, fitur, dan simulasi kredit.</p>
+  </div>
+</section>
+
+<section class="catalog">
+  <div class="container">
+    <div class="tabs" id="tabs" data-reveal>
+      <button class="tab tab--active" data-filter="semua">Semua Unit</button>
+      <button class="tab" data-filter="suv">SUV</button>
+      <button class="tab" data-filter="mpv">MPV</button>
+      <button class="tab" data-filter="sedan">Sedan</button>
+      <button class="tab" data-filter="hatchback">Hatchback</button>
+    </div>
+    <div class="cars" id="cars"></div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container">
+    <h2>Butuh Rekomendasi?</h2>
+    <p>Tim sales kami siap membantu memilih unit sesuai budget dan kebutuhan Anda.</p>
+    <div class="cta-band__btns">
+      <a href="kontak.html" class="btn btn--gold">Hubungi Sales</a>
+      <a href="simulasi.html" class="btn btn--ghost">Simulasi Kredit</a>
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="script.js"></script>
+</body>
+</html>

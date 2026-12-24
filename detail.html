@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Detail Mobil — Prima Motor Bandung</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="katalog">
+<div id="site-header"></div>
+
+<section class="detail-hero">
+  <div class="container">
+    <nav class="crumbs">
+      <a href="index.html">Beranda</a><span>/</span>
+      <a href="katalog.html">Katalog</a><span>/</span>
+      <strong id="crumb-name">Detail Mobil</strong>
+    </nav>
+    <div class="detail-grid">
+      <div class="detail-visual" id="detail-visual"></div>
+      <div class="detail-info" id="detail-info"></div>
+    </div>
+  </div>
+</section>
+
+<section class="detail-body">
+  <div class="container">
+    <div class="detail-tabs">
+      <button class="dtab dtab--active" data-tab="spek">Spesifikasi</button>
+      <button class="dtab" data-tab="fitur">Fitur</button>
+      <button class="dtab" data-tab="desc">Deskripsi</button>
+    </div>
+    <div id="tab-spek" class="dt-content"></div>
+    <div id="tab-fitur" class="dt-content" hidden></div>
+    <div id="tab-desc" class="dt-content" hidden></div>
+  </div>
+</section>
+
+<section class="related-section">
+  <div class="container">
+    <h2>Mobil Lainnya</h2>
+    <div class="cars" id="related-cars"></div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulasi Kredit — Prima Motor Bandung</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="simulasi">
+<div id="site-header"></div>
+
+<section class="page-hero">
+  <div class="container">
+    <nav class="crumbs">
+      <a href="index.html">Beranda</a><span>/</span><strong>Simulasi Kredit</strong>
+    </nav>
+    <h1>Kalkulator Kredit</h1>
+    <p>Geser slider di bawah untuk melihat perkiraan cicilan bulanan sebelum menghubungi tim kami.</p>
+  </div>
+</section>
+
+<section class="sim">
+  <div class="container">
+    <div class="sim__wrap">
+      <div class="sim__panel" data-reveal>
+        <div class="field">
+          <div class="field__top">
+            <label for="harga">Harga Mobil</label>
+            <span class="field__val" id="v-harga">Rp 250.000.000</span>
+          </div>
+          <input type="range" id="harga" min="100000000" max="1000000000" step="5000000" value="250000000">
+        </div>
+        <div class="field">
+          <div class="field__top">
+            <label for="dp">Uang Muka (DP)</label>
+            <span class="field__val" id="v-dp">20%</span>
+          </div>
+          <input type="range" id="dp" min="10" max="50" step="1" value="20">
+        </div>
+        <div class="field">
+          <div class="field__top">
+            <label for="tenor">Tenor</label>
+            <span class="field__val" id="v-tenor">36 Bulan</span>
+          </div>
+          <input type="range" id="tenor" min="12" max="60" step="6" value="36">
+        </div>
+        <div class="field" style="margin-bottom:0">
+          <div class="field__top">
+            <label for="bunga">Suku Bunga (per tahun)</label>
+            <span class="field__val" id="v-bunga">3.5%</span>
+          </div>
+          <input type="range" id="bunga" min="1" max="12" step="0.5" value="3.5">
+        </div>
+      </div>
+
+      <div class="sim__result" data-reveal>
+        <h3>Estimasi Pembiayaan</h3>
+        <div class="res-row"><span>Harga Unit</span><b id="r-harga">Rp 250.000.000</b></div>
+        <div class="res-row"><span>Uang Muka</span><b id="r-dp">Rp 50.000.000</b></div>
+        <div class="res-row"><span>Pokok Pinjaman</span><b id="r-pokok">Rp 200.000.000</b></div>
+        <div class="res-row"><span>Tenor</span><b id="r-tenor">36 Bulan</b></div>
+        <div class="res-total">
+          <small>Angsuran per Bulan</small>
+          <b id="r-angsuran">Rp 5.865.000</b>
+        </div>
+        <a href="kontak.html" class="btn btn--gold btn--block">Ajukan Kredit Sekarang</a>
+        <p class="sim__disc">*Simulasi hanya perkiraan. Angka aktual dapat berbeda tergantung penilaian lembaga pembiayaan, profil kredit, dan ketentuan yang berlaku.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontak — Prima Motor Bandung</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="kontak">
+<div id="site-header"></div>
+
+<section class="page-hero">
+  <div class="container">
+    <nav class="crumbs">
+      <a href="index.html">Beranda</a><span>/</span><strong>Kontak</strong>
+    </nav>
+    <h1>Hubungi Kami</h1>
+    <p>Kunjungi showroom atau kirim pesan. Tim kami siap membantu setiap hari, Senin–Sabtu pukul 08.00–18.00 WIB.</p>
+  </div>
+</section>
+
+<section class="contact">
+  <div class="container">
+    <div class="contact__wrap">
+      <form class="form" id="form" data-reveal>
+        <h3>Formulir Pemesanan &amp; Konsultasi</h3>
+        <p>Isi data di bawah, tim kami akan menghubungi Anda dalam 1×24 jam.</p>
+
+        <div class="form__row">
+          <div class="form__group">
+            <label for="nama">Nama Lengkap *</label>
+            <input type="text" id="nama" placeholder="Nama Anda" required>
+          </div>
+          <div class="form__group">
+            <label for="telp">No. WhatsApp *</label>
+            <input type="tel" id="telp" placeholder="08xxxxxxxxxx" required>
+          </div>
+        </div>
+
+        <div class="form__row">
+          <div class="form__group">
+            <label for="model">Mobil yang Diminati</label>
+            <select id="model">
+              <option value="">Belum menentukan</option>
+              <option value="avanza">Avanza All New</option>
+              <option value="hrv-turbo">HR-V Turbo</option>
+              <option value="xpander">Xpander Ultimate</option>
+              <option value="fortuner">Fortuner VRZ</option>
+              <option value="brio">Brio Satya E</option>
+              <option value="mazda3">Mazda 3 Sedan</option>
+              <option value="ertiga">Ertiga GX Hybrid</option>
+              <option value="civic">Civic RS Turbo</option>
+            </select>
+          </div>
+          <div class="form__group">
+            <label for="tipe">Metode Pembayaran</label>
+            <select id="tipe">
+              <option>Kredit</option>
+              <option>Tunai</option>
+              <option>Trade-In + Kredit</option>
+              <option>Leasing / Corporate</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form__group">
+          <label for="pesan">Pesan Tambahan</label>
+          <textarea id="pesan" placeholder="Contoh: Saya ingin jadwalkan test drive Sabtu pagi..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn--gold btn--block">Kirim Pesan Sekarang</button>
+        <div class="form__msg" id="msg">✅ Terima kasih! Pesan Anda sudah kami terima. Tim kami akan menghubungi Anda segera.</div>
+      </form>
+
+      <div class="info">
+        <div class="info__card" data-reveal><span class="info__ico">📍</span><div><b>Showroom Utama</b><p>Jl. Soekarno-Hatta No. 123, Bandung, Jawa Barat 40235</p></div></div>
+        <div class="info__card" data-reveal><span class="info__ico">📞</span><div><b>Telepon &amp; WhatsApp</b><p>(022) 123-4567 · 0812-3456-7890</p></div></div>
+        <div class="info__card" data-reveal><span class="info__ico">🕒</span><div><b>Jam Operasional</b><p>Senin – Sabtu: 08.00 – 18.00 WIB<br>Minggu: 09.00 – 15.00 WIB</p></div></div>
+        <div class="map" data-reveal>
+          <div>
+            <div class="map__pin">📍</div>
+            <p>Prima Motor Bandung</p>
+            <a href="https://maps.google.com/?q=Bandung" target="_blank" rel="noopener">Buka di Google Maps →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="script.js"></script>
+</body>
+</html>
